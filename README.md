@@ -2,6 +2,8 @@
 
 **Independent website design, development and deployment** · [Visit the original website](https://mejm.tech/)
 
+[![Moon Landing homepage showing the original predictive maintenance portfolio](https://github.com/user-attachments/assets/2b1070fd-8269-4dea-a51f-a8653c697d0c)](https://mejm.tech/)
+
 I built Moon Landing from scratch to give visitors two ways into my work. A recruiter could scan a short career overview, while a technical reader could follow the evidence behind a project.
 
 The live site reflects my earlier focus on aerospace predictive maintenance. My [GitHub profile](https://github.com/Michele-Maestrini) describes my current work on data centre supply chains.
